@@ -1,0 +1,17 @@
+package orientation_task_3_6;
+
+public class Clock {
+    private static Clock instance = null;
+    private double time;
+
+    private Clock() { time = 0; }
+
+    public static Clock getInstance() {
+        if (instance == null) instance = new Clock();
+        return instance;
+    }
+
+    public double getTime() { return time; }
+    public void setTime(double t) { time = t; }
+    public void advanceTime(double dt) { time += dt; }
+}
